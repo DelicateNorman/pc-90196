@@ -1,0 +1,16 @@
+PC-90196, expert review; local checks only. No official checking program.
+$ python3 -IBS submission/verify.py
+(0, 2) weighted entropy less than 1120770213 / 10^9
+(2, -1) weighted entropy less than 795206503 / 10^9
+(2, 1) weighted entropy less than 795209895 / 10^9
+(0, -2) weighted entropy less than 795247378 / 10^9
+(-2, 1) weighted entropy less than 795359292 / 10^9
+(-2, -1) weighted entropy less than 795303310 / 10^9
+120 eigenvalue brackets verified; 2h = 402307/250000 < ln 5
+Two negative controls
+bracket defect rejected
+state defect rejected
+$ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -IB submission/cross.py
+CLW at 60 dps: 1.12077021232 0.795206502229 0.795209894475 0.795247377694 0.795359291258 0.795303309771
+max center discrepancy below 5.01e-13
+30 ordered off-diagonal algebra pairs and 36 two-branch spectra pass

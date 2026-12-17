@@ -1,0 +1,11 @@
+# Research and checks · 17 December 2026 UTC
+
+16:50–16:52. Read #2003 and #2306 and checked the cited arXiv PDFs for both dimension-30 constructions. The earlier challenge has record-update priority. Did not attempt to certify the separate lower-bound claims. For the six conic flags a BFGS search gave 0.833423 nats in conditional entropy; dropping one label with equal remaining weights gave 0.792027. This was a diagnostic, insufficient for arbitrary weights or general maximally entangled inputs.
+
+16:52–16:56. Alternated local entropy minimization with a linear program maximizing the least sampled payoff over flag weights. With seed 571 the second LP gave 0.80273; a direct attempt with one vector gave about 0.80958, too high. Sixteen rounds (7 starts in the first three, 3 later) reached a sampled value around 0.795265. Took four vectors (indices 42,43,45,57, zero based), rounded coordinates at scale 10000, used rational probabilities 1264,2568,3084,3084 over 10000. The search and weights need not be optimal. Checked the cyclic order: indices 2 and 4 in the table must be swapped in the circuit iteration.
+
+16:56–16:57. Used Watrous Theorem 5.35 to compare two conditional expectations with disjoint traceless ranges. Verified all integer determinant signs and rational log bounds independently of the optimization. The largest weighted bound on the five retained flags is 0.795359292. The two controls in README both fail as intended.
+
+16:58–17:00. Checked the row argument for biased laws. When both largest masses exceed 1/2, use a common product-output input for the two most likely branches to handle the smaller joint bound. Checked deterministic laws, one-label ties, the rank-five eigenspace cases and the stabilizer marginal dichotomy. The high-entropy condition is in nats and on the pure test input. The expanded five-qubit preprocessing is not included in that restriction.
+
+17:01–17:02. Recomputed through the alternate J circuit; all 120 centers agreed to within 5.01e-13. Also checked 30 ordered branch pairs and all 36 joint branch spectra. See README.md for commands and check_output.txt for outputs. The JSONL file contains selected timestamped technical actions, source and output excerpts, attempts and drafts. Not a complete transcript. Only the final files in submission/ define the certificate.
